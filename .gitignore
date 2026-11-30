@@ -1,0 +1,4 @@
+# 簽名鑰匙絕對不能放上來
+*.keystore
+*.jks
+_signing/

@@ -1,0 +1,3 @@
+版本：14
+下載：https://raw.githubusercontent.com/tcdoraho/doudou-app/main/apk/doudou_android_v14.apk
+說明：更新改從 GitHub 下載，之後不用再等 Drive
