@@ -1,3 +1,3 @@
-版本：16
-下載：https://raw.githubusercontent.com/tcdoraho/doudou-app/main/apk/doudou_android_v16.apk
-說明：睡前好習慣：晚安模式、豆豆伸懶腰、睡前一件小好事、半夜醒來陪伴、週末作息提示、手機也去睡、早上曬太陽（也包含 v15 的大字易用性改版和省電）
+版本：17
+下載：https://raw.githubusercontent.com/tcdoraho/doudou-app/main/apk/doudou_android_v17.apk
+說明：收下禮物直接打開、更多豆豆的故事（16 個、陪伴小角落聽故事、下午分享、睡前故事）、舊手機 emoji 修正、四方守護按鈕一屏放得下
