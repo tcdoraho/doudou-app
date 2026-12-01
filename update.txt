@@ -1,3 +1,3 @@
-版本：17
-下載：https://raw.githubusercontent.com/tcdoraho/doudou-app/main/apk/doudou_android_v17.apk
-說明：收下禮物直接打開、更多豆豆的故事（16 個、陪伴小角落聽故事、下午分享、睡前故事）、舊手機 emoji 修正、四方守護按鈕一屏放得下
+版本：18
+下載：https://raw.githubusercontent.com/tcdoraho/doudou-app/main/apk/doudou_android_v18.apk
+說明：豆豆會跟著作息想吃、想玩、想瞇一下（頭上冒小泡泡）、三個新甜點小遊戲：疊蛋糕、放草莓、擠霜淇淋
