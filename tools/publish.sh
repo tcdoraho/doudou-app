@@ -8,7 +8,9 @@ cd "$(dirname "$0")/.."
 GOT=$(aapt dump badging "$APK" | sed -n "s/.*versionCode='\([0-9]*\)'.*/\1/p")
 [ "$GOT" = "$V" ] || { echo "APK 裡的 versionCode 是 $GOT，不是 $V"; exit 1; }
 cp "$APK" apk/doudou_android_v$V.apk
+PING=$(grep '^回報：' update.txt || true)   # v19：保留匿名回報的網址
 printf '版本：%s\n下載：https://raw.githubusercontent.com/tcdoraho/doudou-app/main/apk/doudou_android_v%s.apk\n說明：%s\n' "$V" "$V" "$NOTE" > update.txt
+[ -n "$PING" ] && echo "$PING" >> update.txt
 git add apk/doudou_android_v$V.apk update.txt
 git commit -m "發佈 v$V：$NOTE"
 git push -u origin main
