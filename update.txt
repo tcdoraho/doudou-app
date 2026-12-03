@@ -1,3 +1,3 @@
-版本：18
-下載：https://raw.githubusercontent.com/tcdoraho/doudou-app/main/apk/doudou_android_v18.apk
-說明：豆豆會跟著作息想吃、想玩、想瞇一下（頭上冒小泡泡）、三個新甜點小遊戲：疊蛋糕、放草莓、擠霜淇淋
+版本：19
+下載：https://raw.githubusercontent.com/tcdoraho/doudou-app/main/apk/doudou_android_v19.apk
+說明：豆豆每天最多一次匿名回報版本號（只送版本，不送任何個人資料；設定裡可關閉）
